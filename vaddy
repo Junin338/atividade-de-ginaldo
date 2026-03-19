@@ -1,0 +1,17 @@
+A = int(input)
+B = int(input)
+print (A + B)
+
+
+E= int(inpu("digite sua idade"))
+D= int(input("digite seu altura"))
+C= int(input("digite sue nome:"))
+print("sua idade:",E,"ua altura:", D, "seu nome:", C)
+
+
+F = int(input("dias:"))
+U= int(input("Horas: "))
+M= int(input("minutos: "))
+G= int(input("segundos: "))
+TK = (F * 24 * 3600) + (U * 3600) + (M + 60) + G
+print("O total de horas é: ",TK,"S")
